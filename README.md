@@ -6,15 +6,17 @@ A full-stack task management application with JWT authentication, a React fronte
 
 ## Live Demo
 
-- **Frontend:** https://project-task-manager-navy.vercel.app (UI only — backend offline, signup/login won't work)
-- **Backend:** currently offline (hosting trial ended) — run locally with Docker, see below.
+- **App:** https://project-task-manager-navy.vercel.app
+- **API health check:** https://project-task-manager-production-a431.up.railway.app/api/v1/health
+
+> Runs on free hosting. The first request can be slow while the backend wakes up, and demo accounts and tasks are wiped on each redeploy. Please don't use a real password.
 
 ## Quick Start
 
 ### Prerequisites
 
 - Python 3.14+
-- Node.js 18+
+- Node.js 22.12+
 
 ### Backend Setup
 
@@ -107,7 +109,7 @@ Hardened after a self-conducted security review. Controls are verified by automa
 | Validation | Pydantic                              |
 | Auth       | JWT, bcrypt, Flask-Limiter            |
 | Testing    | pytest                                |
-| Deployment | Docker, nginx, Vercel                 |
+| Deployment | Docker, nginx, Vercel, Railway        |
 
 ---
 
